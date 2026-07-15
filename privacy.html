@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Qi Block Blast</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+            background: #f9f9f9;
+        }
+        h1 { color: #1a1a2e; }
+        h2 { color: #16213e; margin-top: 30px; }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        .contact { 
+            background: #f0f0f0; 
+            padding: 15px; 
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Privacy Policy for Qi Block Blast</h1>
+    <p class="last-updated">Last Updated: <span id="date"></span></p>
+
+    <p>Continuum Labs ("we," "us," or "our") respects your privacy. This Privacy Policy explains how we handle information when you use Qi Block Blast (the "App").</p>
+
+    <h2>1. Information We Collect</h2>
+    <p><strong>No Personal Information is Collected.</strong> Qi Block Blast does not collect, store, or transmit any personal information such as your name, email address, phone number, or location.</p>
+    <p>We do not require you to create an account or provide any personal data to use the App.</p>
+
+    <h2>2. Data Storage</h2>
+    <p>All game progress data (including score, Qi, cultivation level, and settings) is stored locally on your device using <strong>SharedPreferences</strong>.</p>
+    <ul>
+        <li>No data is transmitted to any external server</li>
+        <li>No data is shared with third parties</li>
+        <li>You can delete all data by clearing the app data from your device settings</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <p>Qi Block Blast does not use any third-party analytics, advertising, or tracking services.</p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>Our App is safe for children and does not collect any personal information from anyone, including children under 13. We comply with the Children's Online Privacy Protection Act (COPPA).</p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. The "Last Updated" date at the top of this page indicates when the policy was last revised.</p>
+
+    <h2>6. Contact Us</h2>
+    <div class="contact">
+        <p><strong>Continuum Labs</strong><br>
+        Email: <a href="mailto:support@continuumlabs.dev">support@continuumlabs.dev</a></p>
+    </div>
+
+    <p style="margin-top: 30px; font-size: 12px; color: #999;">© 2026 Continuum Labs. All rights reserved.</p>
+</div>
+
+<script>
+    document.getElementById('date').textContent = new Date().toLocaleDateString('en-US', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+    });
+</script>
+</body>
+</html>
